@@ -10,3 +10,4 @@
 ![pro def 2](https://user-images.githubusercontent.com/42280081/45931110-97e9b980-bf86-11e8-985c-4c3309575b08.PNG)
 ![establish functions](https://user-images.githubusercontent.com/42280081/45931115-a2a44e80-bf86-11e8-9082-e2a484bc4799.PNG)
 
+![problem definition](https://user-images.githubusercontent.com/42487082/49510225-948b7c00-f8ad-11e8-8adb-037aa6ec1a4c.PNG)
